@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://marcio-running-1527.onrender.com/sitemap.xml
+Sitemap: https://marcioclub.cfd/sitemap.xml
